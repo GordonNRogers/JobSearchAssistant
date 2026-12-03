@@ -138,6 +138,7 @@ These results describe the recorded verification run; rerun the commands above a
 
 ## Documentation
 
+- [Project Relationships](docs/Project-Relationships.md) — cross-project ownership and data boundaries.
 - [ChatGPT Session Start Prompt](docs/SessionStartPrompt.md) — repository-specific instructions and current project baseline for starting a new ChatGPT session.
 - [Requirements](docs/Requirements.md) — product needs, workflows, scope, and acceptance criteria.
 - [Architecture](docs/Architecture.md) — technical structure, persistence, hosting, backup, and deployment.
