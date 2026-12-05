@@ -12,8 +12,11 @@ Use **JobSearchAssistant** when starting or describing a ChatGPT session for thi
 
 - **JobSearch2026** is the private system of record for employment-transition strategy, canonical resume content, opportunities after publication, applications, networking, and career decisions. This application is a supporting capture tool; it does not own those records.
 - **SeniorDevRoadmap** is a separate competency-development project. It may inform technical interview preparation, but competency ratings and assessment evidence do not belong in this application's data model.
-- **Local-AI-Development-Playbook** owns local AI coding tools and experiments. It is not this application's architecture or product roadmap.
-- **OllamaWorkbench** is an independent local Ollama application, not a dependency or component of JobSearchAssistant.
+- **Local-AI-Development-Playbook** owns local AI-assisted coding tools and experiments. It is not this application's architecture or product roadmap, nor the umbrella owner of the user's broader AI/LLM engineering track.
+- **OllamaWorkbench** is an independent local Ollama interaction utility, not a dependency or component of JobSearchAssistant.
+- **JobSearch2026** owns the employment strategy, including the user's separate parallel AI/LLM development track and how AI-related roles fit the job search.
+- **SeniorDevRoadmap** owns broad senior .NET competency and career-readiness development. JobSearchAssistant implementation evidence may be considered there only when it supports a specific competency.
+- **DevLeadRoadmap** is historical; SeniorDevRoadmap is the active senior individual-contributor roadmap.
 
 This repository is public. Do not add private candidate records, resume content, credentials, or sensitive information from JobSearch2026 to its source, issues, examples, or documentation.
 

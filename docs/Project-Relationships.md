@@ -4,8 +4,11 @@ JobSearchAssistant is a supporting application in a broader set of independent p
 
 - **JobSearch2026** is the private system of record for employment-transition strategy, canonical resume content, selected opportunities after publication, applications, networking, and career decisions. JobSearchAssistant captures opportunities and may publish them through the separately approved integration. JobSearch2026 remains authoritative after publication.
 - **SeniorDevRoadmap** owns competency assessment, evidence, and targeted development. Competency ratings and assessment records do not belong in this application's data model.
-- **Local-AI-Development-Playbook** owns local AI coding tools, agent/model evaluation, and development experiments. It is not this application's product roadmap or runtime dependency.
-- **OllamaWorkbench** is an independent local Ollama application, not a component or dependency of JobSearchAssistant.
+- **Local-AI-Development-Playbook** owns local AI-assisted coding tools, agent/model evaluation, and development experiments. It is not this application's product roadmap or runtime dependency, and it does not own the user's broader AI/LLM application-engineering track.
+- **OllamaWorkbench** is an independent local Ollama interaction utility, not a component or dependency of JobSearchAssistant.
+- **JobSearch2026** owns the career-level strategy, including the separate parallel AI/LLM development track and the decision to treat AI involvement as a positive job-selection factor rather than a requirement.
+- **SeniorDevRoadmap** owns broad senior .NET competency assessment and career-readiness development. This application may provide project evidence, but the detailed competency assessment belongs there.
+- **DevLeadRoadmap** is historical; SeniorDevRoadmap is the active senior individual-contributor roadmap.
 - **DevLeadRoadmap** is historical and is not the active senior individual-contributor roadmap.
 
 ## Data and privacy boundaries
