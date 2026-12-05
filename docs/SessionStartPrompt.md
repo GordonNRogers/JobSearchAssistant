@@ -17,8 +17,11 @@ This repository is the source of truth for the application's requirements, archi
 Project boundaries:
 - **JobSearch2026** owns employment-transition strategy, the canonical resume, selected opportunity records after publication, applications, networking, and career decisions. JobSearchAssistant is a supporting capture application, not the system of record.
 - **SeniorDevRoadmap** owns senior .NET competency assessments and development evidence. Do not put competency ratings or assessment records in this application's data model.
-- **Local-AI-Development-Playbook** owns local AI coding tools, model/agent evaluation, experiments, and development workflows. It is not this application's architecture or product roadmap.
-- **OllamaWorkbench** is an independent local Ollama application, not a dependency or component of JobSearchAssistant.
+- **Local-AI-Development-Playbook** owns local AI-assisted coding tools, model/agent evaluation, experiments, and development workflows. It is not this application's architecture or product roadmap, nor the umbrella owner of the user's broader AI/LLM engineering track.
+- **OllamaWorkbench** is an independent local Ollama interaction utility, not a dependency or component of JobSearchAssistant.
+- **JobSearch2026** owns the career-level strategy and the separate parallel AI/LLM development track; AI involvement is a positive job-selection factor, not a requirement.
+- **SeniorDevRoadmap** owns broad senior .NET competency assessment and career-readiness development. This application may provide evidence, but does not own that roadmap.
+- **DevLeadRoadmap** is historical; SeniorDevRoadmap is the active senior individual-contributor roadmap.
 
 This repository is public. Never add private candidate records, resume content, credentials, or sensitive information from JobSearch2026 to source, issues, examples, or documentation.
 
